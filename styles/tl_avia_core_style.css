@@ -1,0 +1,48 @@
+.tl-avia-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tl-avia-card:hover {
+    transform: translateY(-5px);
+}
+
+.tl-avia-card-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.tl-avia-card-body {
+    padding: 20px;
+}
+
+.tl-avia-card-title {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin: 0 0 10px;
+    color: #222;
+}
+
+.tl-avia-card-description {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.tl-avia-card-button {
+    display: inline-block;
+    background-color: #0073aa;
+    color: #fff;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.tl-avia-card-button:hover {
+    background-color: #005f87;
+}
